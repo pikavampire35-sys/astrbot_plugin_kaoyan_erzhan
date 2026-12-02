@@ -108,9 +108,9 @@ stateDiagram-v2
 
 ## 安装
 
-**插件市场**：AstrBot 面板 → 插件 → 搜索「考研二战」→ 安装。
+**下载安装包**：从 [Releases](https://github.com/pikavampire35-sys/astrbot_plugin_kaoyan_erzhan/releases) 拿 zip，解压到 `data/plugins/`，重载插件。
 
-**手动**：
+**或者用 git**：
 
 ```bash
 cd /path/to/astrbot/data/plugins
@@ -122,6 +122,8 @@ git clone https://github.com/pikavampire35-sys/astrbot_plugin_kaoyan_erzhan.git
 要求：AstrBot ≥ 4.26，Python ≥ 3.10。
 
 装完先发一条 `/考研状态`，有面板就通了。
+
+> 这个插件还没提交到 AstrBot 官方插件市场，所以在面板里搜不到，只能手动装。
 
 ---
 
